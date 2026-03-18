@@ -2,17 +2,6 @@ from turtle import *
 
 t = Turtle()
 
-# Desenhando o quadrado
-
-t.color("black")
-t.begin_fill()
-t.fillcolor("red")
-for _ in range(3):
-    t.forward(200)
-    t.left(90)
-
-t.end_fill()
-
 
 
 # Comeco do plano cartesiano
@@ -20,33 +9,95 @@ t.pu()
 t.goto(0, 0)
 t.pd()
 
-t.forward(300)
+
+t.fd(300)
 t.stamp()
+t.goto(0, 0)
+t.pd()
+t.lt(90)
+t.fd(300)
+t.stamp()
+t.goto(0, 0)
+t.pd()
+t.lt(90)
+t.fd(300)
+t.stamp()
+t.goto(0, 0)
+t.pd()
+t.lt(90)
+t.fd(300)
+t.stamp()
+
+# pentagono
+
+color = textinput("Obter cor","Digite a cor desejada:")
 
 t.pu()
-t.goto(-300, 0)
+t.goto(-150,-150)
 t.pd()
-t.right(90)
-t.stamp()
-t.left(180)
-t.forward(300)
-t.forward(300)
-t.stamp()
+t.color("purple")
+t.begin_fill()
+t.fillcolor(color)
+for _ in range(5):
+       t.fd(108)
+       t.right(72)
+t.end_fill()
+
+# triangulo
+
+color = textinput("Obter cor","Digite a cor desejada:")
+
 t.pu()
-t.goto(0, 300)
+t.goto(150,150)
 t.pd()
-t.left(90)
-t.stamp()
-t.right(180)
-t.forward(300)
+t.color("blue")
+t.begin_fill()
+t.fillcolor(color)
+for _ in range(3):
+      t.fd(100)
+      t.lt(120)    
+t.end_fill()
 
-color = textinput("obter cor", "digite a cor desejada:")
+# octogono
 
-t  .color("black")
-tt  .begin_fill()
-tt.  fillcolor(color)
-t  .circle(50)
-t.  end_fill()
+color = textinput("Obter cor","Digite a cor desejada:")
+
+t.pu()
+t.goto(375,-150)
+t.pd()
+t.color("green")
+t.begin_fill()
+t.fillcolor(color)
+for _ in range(8):
+       t.fd(135)
+       t.right(45)
+t.end_fill()
+
+# hexagono
+
+color = textinput("Obter cor","Digite a cor desejada:")
+
+t.pu()
+t.goto(-150,150)
+t.pd()
+t.color("red")
+t.begin_fill()
+t.fillcolor(color)
+for _ in range(6):
+      t.right(60)
+      t.fd(90)
+t.end_fill()
+
+#espiral
+
+t.penup()
+t.goto(250, 250) 
+t.pendown()
+
+for i in range(100):
+    t.forward(i)
+    t.right(45)
+
 
 mainloop()
 
