@@ -1,21 +1,8 @@
-from turtle import Turtle
+from turtle import *
 
 t = Turtle()
 
 # Desenhando o quadrado
-
-t.forward(200)
-t.left(90)
-t.forward(200)
-t.left(90)
-t.forward(200)
-t.left(90)
-t.forward(200)
-t.pu()
-t.goto(200, 300)
-t.pd()
-
-# Da pra fazer mais rapido?
 
 t.color("black")
 t.begin_fill()
@@ -23,8 +10,10 @@ t.fillcolor("red")
 for _ in range(3):
     t.forward(200)
     t.left(90)
-t.forward(200)
+
 t.end_fill()
+
+
 
 # Comeco do plano cartesiano
 t.pu()
@@ -35,32 +24,45 @@ t.forward(300)
 t.stamp()
 
 t.pu()
-t.goto(-200, 0)
+t.goto(-300, 0)
 t.pd()
-
+t.right(90)
+t.stamp()
+t.left(180)
+t.forward(300)
+t.forward(300)
+t.stamp()
+t.pu()
+t.goto(0, 300)
+t.pd()
+t.left(90)
+t.stamp()
+t.right(180)
+t.forward(300)
 
 color = textinput("obter cor", "digite a cor desejada:")
 
-t.color("black")
-t.begin_fill()
-t.fillcolor(color)
-t.circle(50)
-t.end_fill()
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+t  .color("black")
+tt  .begin_fill()
+tt.  fillcolor(color)
+t  .circle(50)
+t.  end_fill()
 
 mainloop()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
